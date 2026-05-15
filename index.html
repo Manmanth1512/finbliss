@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Finbliss is a financial consulting and accounting firm helping businesses stay financially sound, compliant, and decision-ready."
+    />
+    <title>Finbliss | Financial Consulting & Accounting</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Source+Sans+3:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Finbliss home">
+        <span class="brand-mark">F</span>
+        <span>Finbliss</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Contact Us</a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        data-menu-toggle
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" data-mobile-menu>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a class="mobile-cta" href="#contact">Contact Us</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Financial consulting & accounting</p>
+            <h1 class="interactive-headline" data-headline>
+              <span>Financial</span>
+              <span>Precision.</span>
+              <span>Practical</span>
+              <span>Insight.</span>
+            </h1>
+            <p class="hero-text">
+              Helping businesses stay financially sound, compliant, and
+              decision-ready.
+            </p>
+            <div class="hero-proof" aria-label="Finbliss strengths">
+              <span>Audit</span>
+              <span>Taxation</span>
+              <span>MIS Reporting</span>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal delay-1" aria-label="Finbliss compliance dashboard">
+            <div class="statement-card">
+              <span>Compliance status</span>
+              <strong>On Track</strong>
+              <p>Audit, tax, and reporting priorities aligned.</p>
+            </div>
+            <div class="dashboard-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="founder-card">
+          <div class="founder-photo reveal">
+            <img src="assets/founder-me.png" alt="Manmath Shewalkar, Founder of Finbliss" />
+          </div>
+          <div class="founder-copy reveal delay-1">
+            <p class="eyebrow">About Us</p>
+            <h2 class="founder-kicker">Meet the Founder</h2>
+            <h3 class="founder-name">Manmath Shewalkar</h3>
+            <p class="founder-role">Founder of Finbliss</p>
+            <p class="credential">Semi-Qualified Chartered Accountant</p>
+            <p>
+              With over 5 years of core experience in audit, taxation, and
+              financial analysis, Manmath brings a unique cross-border
+              perspective to financial reporting and compliance, currently
+              serving as a Bookkeeper at a US-based consulting firm.
+            </p>
+            <p>
+              His extensive background spans statutory audits, GST & income tax
+              filings, financial projections, and MIS reporting across diverse
+              sectors-including construction, dairy, and mobile technology. At
+              Finbliss, Manmath combines technical precision with practical
+              insight, ensuring your business remains compliant, financially
+              robust, and strategically primed for growth.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Services</p>
+          <h2>Structured support across accounting, tax, audit, and compliance.</h2>
+          <p>
+            Each service area is designed to bring order, accuracy, and
+            management clarity to your finance function.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <h3>Advisory & Consultancy</h3>
+            <ul>
+              <li>Project Finance</li>
+              <li>Business Process Outsourcing (BPO)</li>
+              <li>Accounting Systems & Internal Controls</li>
+              <li>Corporate & Secretarial Compliances</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal delay-1">
+            <span class="service-number">02</span>
+            <h3>Audit & Assurance</h3>
+            <ul>
+              <li>Internal Audits</li>
+              <li>Management and Process Audits</li>
+              <li>GST Audit</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal delay-2">
+            <span class="service-number">03</span>
+            <h3>Direct Tax</h3>
+            <ul>
+              <li>Filing of Income tax returns</li>
+              <li>Tax Planning & Advisory</li>
+              <li>TDS Compliance and Advisory Services</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal delay-3">
+            <span class="service-number">04</span>
+            <h3>Indirect Tax</h3>
+            <ul>
+              <li>Filing of GST returns</li>
+              <li>Representation services before GST authorities</li>
+              <li>Assistance in obtaining GST Registration</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="contact-panel reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's build a sound financial future together.</h2>
+            <p>
+              Speak with Finbliss for accounting, tax, audit, compliance, and
+              advisory support built around practical business needs.
+            </p>
+          </div>
+          <div class="contact-details">
+            <a href="tel:+917887546614">
+              <span>Phone</span>
+              +91 7887546614
+            </a>
+            <a href="mailto:manmath.s@mail.ca.in">
+              <span>Email</span>
+              manmath.s@mail.ca.in
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand" href="#home">
+          <span class="brand-mark">F</span>
+          <span>Finbliss</span>
+        </a>
+        <p>Financial Precision. Practical Insight.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
